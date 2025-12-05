@@ -4,7 +4,7 @@ An AI-powered agent for transforming container orchestration specifications betw
 
 ## Overview
 
-Specctl Agent is built with the [Strands Agent SDK](https://github.com/strands-ai/strands-agents) and leverages Large Language Models to provide intelligent, natural language-driven transformations of container orchestration resources. It replaces the original CLI-based `specctl` tool with a modern, AI-powered approach.
+Specctl Agent is built with the [Strands Agent SDK](https://github.com/strands-agents) and leverages Large Language Models to provide intelligent, natural language-driven transformations of container orchestration resources. It replaces the original CLI-based `specctl` tool with a modern, AI-powered approach.
 
 ## Features
 
@@ -57,7 +57,7 @@ Specctl Agent is built with the [Strands Agent SDK](https://github.com/strands-a
 
 ### Prerequisites
 
-- Python 3.8 or higher
+- Python 3.10 or higher (required by strands-agents)
 - AWS credentials (for ECS transformations)
 - Terraform (for deploying generated infrastructure)
 
@@ -65,8 +65,8 @@ Specctl Agent is built with the [Strands Agent SDK](https://github.com/strands-a
 
 ```bash
 # Clone the repository
-git clone https://github.com/awslabs/specctl.git
-cd specctl
+git clone https://github.com/aws-shawn/specctl-agent.git
+cd specctl-agent
 
 # Create virtual environment
 python3 -m venv venv
@@ -76,7 +76,7 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 
 # Install the agent
-cd specctl_agent
+cd specctl-agent
 pip install -e .
 ```
 
@@ -320,7 +320,7 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 
 ## Acknowledgments
 
-- Built with [Strands Agent SDK](https://github.com/strands-ai/strands-agents)
+- Built with [Strands Agent SDK](https://github.com/strands-agents)
 - Original `specctl` CLI tool (now archived) provided the foundation
 - AWS Labs for supporting open source infrastructure tools
 
